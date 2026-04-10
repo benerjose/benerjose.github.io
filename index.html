@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#000" />
+    <meta name="description" content="José Bener | Portfolio — Product Designer and PhD candidate at Linköping University. Exploring data literacy as a creative and critical practice." />
+    <meta name="keywords" content="jose bener, josé bener, product designer, data literacy, phd, linkoping university, figma, ux, ui" />
+    <meta name="author" content="José Bener" />
+    <meta property="og:title" content="José Bener | Portfolio" />
+    <meta property="og:description" content="Product Designer and PhD candidate exploring data literacy as a creative and critical practice." />
+    <meta property="og:url" content="https://josebener.github.io" />
+    <meta property="og:site_name" content="José Bener Portfolio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="José Bener | Portfolio" />
+    <meta name="twitter:description" content="Product Designer and PhD candidate exploring data literacy as a creative and critical practice." />
+    <title>José Bener | Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="src/png/main-favicon.png" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Passions+Conflict&family=Orbitron&family=Fira+Code&family=Six+Caps" />
+</head>
+
+<body class="body">
+    <div id="preloader"></div>
+    <noscript>Allow Javascript</noscript>
+
+    <header>
+        <div class="cursor-inner" id="cursor-inner"></div>
+        <div class="cursor-outer" id="cursor-outer"></div>
+        <nav class="navbar" id="navbar">
+            <div class="hey">Hej Hej!</div>
+            <div class="logo" tabindex="0" aria-label="José Bener logo">
+                <img src="src/png/nav-avatar.png" alt="avatar" id="nav-avatar"/>
+            </div>
+            <div class="navbar-tabs" id="navbar-tabs">
+                <ul class="navbar-tabs-ul">
+                    <li class="home activeThistab"><a href="#home" aria-label="Home menu button">&#60;/Home&#62;</a></li>
+                    <li class="about"><a href="#about" aria-label="About menu button">&#60;/AboutMe&#62;</a></li>
+                    <li class="skills"><a href="#skills" aria-label="Skills menu button">&#60;/Skills&#62;</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hamburger" id="hamburger">
+            <button id="hamburger-button" onclick="hamburgerMenu()" aria-label="Menu Button">
+                <span class="burger-bar" id="burger-bar1"></span>
+                <span class="burger-bar" id="burger-bar2"></span>
+                <span class="burger-bar" id="burger-bar3"></span>
+            </button>
+        </div>
+
+        <div class="mobiletogglemenu" id="mobiletogglemenu">
+            <ul class="mobile-navbar-tabs-ul" id="mobile-ul">
+                <li class="home"><a href="#home" onclick="hidemenubyli()">&#60;/Home&#62;</a></li>
+                <li class="about"><a href="#about" onclick="hidemenubyli()">&#60;/AboutMe&#62;</a></li>
+                <li class="skills"><a href="#skills" onclick="hidemenubyli()">&#60;/Skills&#62;</a></li>
+            </ul>
+        </div>
+
+        <section class="landing-page-container" id="home">
+            <div class="blob"></div>
+            <div class="text-content">
+                <article id="hello-friend">Hi, I'm</article>
+                <article id="name">José Bener.</article>
+                <article id="work">Product Designer & Researcher.</article>
+                <p id="info-para">PhD candidate at Linköping University exploring data literacy as a creative and critical practice. Previously in STEM education, now building flexible, context-sensitive resources that support meaningful engagement with data.</p>
+                <div class="contact-btn-div">
+                    <a href="mailto:benerjose@gmail.com" tabindex="-1">
+                        <button class="letsTalkBtn">
+                            <p class="letsTalkBtn-text">Let's Talk!</p>
+                            <span class="letsTalkBtn-BG"></span>
+                        </button>
+                    </a>
+                    <div class="setting-container" id="setting-container">
+                        <input type="checkbox" id="switchforsetting" onclick="settingtoggle()" />
+                        <div class="visualmodetogglebuttoncontainer" id="visualmodetogglebuttoncontainer">
+                            <input type="checkbox" id="switchforvisualmode" onclick="visualmode()" />
+                        </div>
+                        <div class="soundtogglebuttoncontainer" id="soundtogglebuttoncontainer">
+                            <input type="checkbox" id="switchforsound" onclick="playpause()" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section-container" id="about">
+            <div class="about-section">
+                <div class="section-heading">
+                    <h2 class="section-heading-article" tabindex="0" aria-label="About me heading">&#60;/AboutMe&#62;</h2>
+                    <p class="sectionHeadingP"></p>
+                </div>
+                <div class="info-dp-section">
+                    <div class="about-info">
+                        <p>I am a PhD candidate at Linköping University with a background in product design. My work explores data literacy beyond technical skills, approaching it as a creative and critical practice of crafting, questioning, and interpreting data.</p>
+                        <p>Previously, I worked in STEM education, co-designing tools and learning experiences with educators and students. Now, I focus on developing flexible, context-sensitive resources that support meaningful engagement with data, including collaborations with local communities. I'm particularly interested in how working with data can become a democratic act, shaping how people understand and participate in the world around them.</p>
+                        <button class="resume-btn" id="resume-btn" onclick="openResume()">
+                            <div class="sign">
+                                <svg viewBox="0 0 640 512">
+                                    <path d="M144 480C64.5 480 0 415.5 0 336c0-62.8 40.2-116.2 96.2-135.9c-.1-2.7-.2-5.4-.2-8.1c0-88.4 71.6-160 160-160c59.3 0 111 32.2 138.7 80.2C409.9 102 428.3 96 448 96c53 0 96 43 96 96c0 12.2-2.3 23.8-6.4 34.6C596 238.4 640 290.1 640 352c0 70.7-57.3 128-128 128H144zm79-167l80 80c9.4 9.4 24.6 9.4 33.9 0l80-80c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-39 39V184c0-13.3-10.7-24-24-24s-24 10.7-24 24V318.1l-39-39c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9z"/>
+                                </svg>
+                            </div>
+                            <div class="text">Resume</div>
+                        </button>
+                    </div>
+                    <div class="dp">
+                        <img src="src/webp/jose.webp" alt="José Bener" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section-container" id="skills">
+            <div class="skills-section">
+                <div class="section-heading" data-aos="fade-up">
+                    <h2 class="section-heading-article" tabindex="0" aria-label="Skills heading">&#60;/Skills&#62;</h2>
+                    <p class="sectionHeadingP"></p>
+                </div>
+                <div class="frontend-dev-section">
+                    <h3 class="frontend-dev-heading" data-aos="fade-up" tabindex="0">Tech Stack</h3>
+                    <ul class="tech-stack-wrapper">
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/htmllogo.png" alt="Html" /><span class="tooltip">HTML</span></li>
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/csslogo.png" alt="CSS" /><span class="tooltip">CSS</span></li>
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/jslogo.png" alt="JavaScript" /><span class="tooltip">JS</span></li>
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/githublogo.png" alt="GitHub" /><span class="tooltip">GITHUB</span></li>
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/gitlogo.png" alt="Git" /><span class="tooltip">GIT</span></li>
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/pslogo.png" alt="Photoshop" /><span class="tooltip">ADOBE PS</span></li>
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/ailogo.png" alt="Illustrator" /><span class="tooltip">ADOBE AI</span></li>
+                        <li class="tech-stack-box" data-aos="fade-up"><img src="./src/png/figmalogo.png" alt="Figma" /><span class="tooltip">FIGMA</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" style="position:relative">
+        <button id="backtotopbutton" onclick="scrolltoTopfunction()">&#8592; BACK TO TOP</button>
+        <div class="footer-background">
+            <div class="footer-blob"></div>
+        </div>
+        <div class="footer-foreground">
+            <div class="footercontainer">
+                <div class="social-media-container">
+                    <div class="getintouch-heading">
+                        <article>GetinTouch();</article>
+                    </div>
+                    <div class="logos">
+                        <a href="https://www.instagram.com/josebener_/" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 448 512" class="SocialHandle">
+                                <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/>
+                            </svg>
+                        </a>
+                        <a href="https://se.linkedin.com/in/josebener" target="_blank" aria-label="LinkedIn">
+                            <svg viewBox="0 0 448 512" class="SocialHandle">
+                                <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+                            </svg>
+                        </a>
+                        <a href="https://liu.se/en/employee/josde97" target="_blank" aria-label="LiU Profile">
+                            <svg viewBox="0 0 512 512" class="SocialHandle">
+                                <path d="M352 256c0 22.2-1.2 43.6-3.3 64H163.3c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64H348.7c2.2 20.4 3.3 41.8 3.3 64zm28.8-64H503.9c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64H380.8c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32H376.7c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0H167.7c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0H18.6C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192H131.2c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64H8.1C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6H344.3c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352H135.3zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6H493.4z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:benerjose@gmail.com" aria-label="Email">
+                            <svg viewBox="0 0 512 512" class="SocialHandle" id="GmailLogo">
+                                <path d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init();</script>
+    <script>
+        function openResume() {
+            window.open("https://drive.google.com/file/d/18rJQWfFTKwjTDXOp5Ilv-YLKF5kGguIz/view?usp=sharing", "_blank");
+        }
+    </script>
+</body>
+</html>
